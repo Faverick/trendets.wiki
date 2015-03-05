@@ -1,1 +1,1 @@
-Welcome to the trendets wiki!
+Bug tracking - https://trendets.myjetbrains.com/youtrack/dashboard
