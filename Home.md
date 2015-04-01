@@ -1,4 +1,5 @@
 Bug tracking - https://trendets.myjetbrains.com/youtrack/dashboard
+Continuous Integration - https://travis-ci.org/Faverick/trendets
 
 Git Integration tutorial - http://confluence.jetbrains.com/display/YTD6/GitHub+Integration+Tutorial (в конце показан пример коммита, закрывающего issue)
 
