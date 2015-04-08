@@ -1,6 +1,7 @@
-Bug tracking - https://trendets.myjetbrains.com/youtrack
-
-Continuous Integration - https://travis-ci.org/Faverick/trendets
+[Bug tracking](https://trendets.myjetbrains.com/youtrack)   
+[Continuous Integration](https://travis-ci.org/Faverick/trendets)   
+[Documentation](http://faverick.github.io/trendets/doc/)   
+[Code Analysis](http://faverick.github.io/trendets/report/)
 
 Git Integration tutorial - http://confluence.jetbrains.com/display/YTD6/GitHub+Integration+Tutorial (в конце показан пример коммита, закрывающего issue)
 
