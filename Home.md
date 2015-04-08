@@ -1,5 +1,7 @@
 [Bug tracking](https://trendets.myjetbrains.com/youtrack)   
 [Continuous Integration](https://travis-ci.org/Faverick/trendets)   
+   
+[Home Page](http://faverick.github.io/trendets)  
 [Documentation](http://faverick.github.io/trendets/doc/)   
 [Code Analysis](http://faverick.github.io/trendets/report/)
 
