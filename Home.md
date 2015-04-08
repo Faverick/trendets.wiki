@@ -1,4 +1,4 @@
-Bug tracking - https://trendets.myjetbrains.com/youtrack/dashboard
+Bug tracking - https://trendets.myjetbrains.com/youtrack
 
 Continuous Integration - https://travis-ci.org/Faverick/trendets
 
